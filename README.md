@@ -1,2 +1,2 @@
-# radio.thenullplayer.com
+# Radio.TheNullPlayer.com
 TNP RADIO
