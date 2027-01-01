@@ -5,3 +5,15 @@ audio
   color: #2A5428;
   background-color: #669463;
 }
+
+-webkit-media-controls-panel
+{
+  color: #669463;
+  background-color: #0A3108;
+}
+
+-webkit-media-controls-playbutton
+{
+  color: #2A5428;
+  background-color: #669463;
+}
