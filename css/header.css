@@ -1,12 +1,13 @@
 .header
 {
-  height: 192px;
+  height: 96px;
   width: 96%;
   background-color: #467344;
   color: #194617;
   margin-left: auto;
   margin-right: auto;
   margin-top: 8px;
+  margin-bottom: 8px;
   padding-top: 16px;
   padding-left: auto;
   padding-right: auto;
