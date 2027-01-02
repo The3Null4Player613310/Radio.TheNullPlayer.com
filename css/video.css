@@ -5,7 +5,12 @@ video
   color: #2A5428;
   background-color: #669463;
 }
-
+-webkit-media-controls-enclosure
+{
+  color: #669463;
+  background-color: #0A3108;
+  border-radius: 0px;
+}
 -webkit-media-controls-panel
 {
   color: #669463;
