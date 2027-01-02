@@ -19,9 +19,12 @@
     </div>
     <br>
     <div class="content" align="center">
-    <video controls preload="none" align="center" crossorigin="use-credentials" src="http://stream.radio.thenullplayer.com:8000/live" type="audio/mpegurl">
+    <audio controls preload="metadata" align="center" crossorigin="use-credentials">
+      <source src="http://stream.radio.thenullplayer.com:8000/live" type="audio/mpegurl"></source>
+      <source src="http://stream.radio.thenullplayer.com:8000/live.m3u" type="audio/mpeg"></source>
+      <source src="http://stream.radio.thenullplayer.com:8000/live.xspf" type="audio/xspf"></source>
       This browser does not support streaming audio.
-    </video>
+    </audio>
     </div>
     <div class="footer" align="center">
       COPYRIGHT &copy; GPL-V2 ONLY
